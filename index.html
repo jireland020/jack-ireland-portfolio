@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <title>Final Project</title>
+  <style>
+    body{
+      padding: 120px 0px;
+      background-color: #E0CB60;
+      margin: 0px;
+      box-sizing: border-box;
+    }
+    
+    .container{
+    height: 580px; 
+    width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 25% 50% 25%;
+    background-color: #EBE6AF;
+    
+  }
+    .grid-item{
+      position: relative;
+      text-align: center;
+      border: 2px dashed red;
+        
+      }
+    .circle{
+      display: block;
+      margin: 0 auto;
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      background-color: #2F2A08;
+      
+    }
+    
+    .me .circle{
+      margin-top: 230px;
+    }
+    .contact .circle{
+      margin-top: 230px;
+    }
+    
+    .gallery .circle{
+      width: 250px;
+      height: 250px;
+      margin-top: 195px;
+      
+    }
+    
+    .grid-item h2{
+      position: absolute;
+      left: 0px;
+      right: 0px;
+      font-family: "Spectral", serif;
+        font-weight: 500;
+        font-style: normal;
+        font-size: 2.5em;
+        margin: 0;
+        color: #2F2A08;
+    }
+    
+    .me h2{
+      top: 160px;
+    }
+    
+    .contact h2{
+      top: 160px;
+    }
+    
+    .gallery h2{
+      top: 460px;
+    }
+    
+    .tree{
+      position: absolute;
+      top: 150px;
+      left: 170px;
+}
+    
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="grid-item me">
+      <h2>ME</h2>
+      <div class="circle">
+      </div>
+      
+    </div>
+    <div class="grid-item gallery">
+      <div class="circle"></div>
+      <img class="tree" src="treeuse.png" width="260" height="364" alt="A Distorted Tree">
+      <h2>GALLERY</h2>
+    </div>
+    <div class="grid-item contact">
+      <h2>CONTACT</h2>
+      <div class="circle"></div>
+    </div>
+  </div>
+</body>
+</html>
