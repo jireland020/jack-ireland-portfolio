@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <title>Contact</title>
+    <style>
+      body{
+        margin: 0;
+        padding: 0px;
+        background-color: #BDBDBD;
+        box-sizing: border-box;
+        
+      }
+      
+      .container{
+        position: relative;
+        width: 1200px;
+        height: 820px;
+        margin: 0 auto;
+        
+      }
+      
+      .dial{
+        position: absolute;
+        left: 224px;
+        top: -12px;
+      }
+      
+      .card{
+        position: absolute;
+        left: 0px;
+        top: 120px;
+        width: 1200px;
+        height: 580px;
+        box-sizing: border-box;
+        background-color: #B7AB76;
+        border: 10px solid #E2E2E2;
+        opacity: 0.77;
+      }
+      
+      .title{
+        position: absolute;
+        left: -10px;
+        right: 0px;
+        top: 180px;
+        font-family: "Pinyon Script", cursive;
+        font-weight: 400;
+        font-size: 10em;
+        text-align: center;
+        color: #000000;
+        /*
+        Code copied from Claude.ai (Lines 62-63)
+        Prompt used: In html, is it possible to give title text this coloured outline like in the mockup shown?
+        +screenshot of text from figma mockup attached
+        */
+        -webkit-text-stroke: 6px #FFF4C2;
+        paint-order: stroke fill;
+      }
+      
+      .insta{
+        position: absolute;
+        left: 0px;
+        right: 0px;
+        margin: 0px;
+        font-family: "Arvo", serif;
+        font-weight: 400;
+        font-size: 3em;
+        text-align: center;
+        top: 507px;
+      }
+      
+      .email{
+        position: absolute;
+        left: 0px;
+        right: 0px;
+        margin: 0px;
+        font-family: "Arvo", serif;
+        font-weight: 400;
+        font-size: 3em;
+        text-align: center;
+        top: 584px;
+      }
+      
+      .logo{
+        vertical-align: middle;
+        margin-right: 10px;
+        margin-bottom: 7px;
+      }
+      
+      a{
+        color: #FFFFFF;
+        text-decoration: none;
+      }
+      
+      a:visited{
+        color: #FFFFFF;
+      }
+      
+      a:hover{
+        color: #F2E6A0;
+      }
+      
+      a:active{
+        color: #B5AE82;
+      }
+      
+      .home-button{
+        position: absolute;
+        top: 60px;
+        left: 0px;
+        padding: 10px 22px;
+        background-color: #B7AB76;
+        color: #ADEDD1;
+        font-family: "Arvo", serif;
+        font-size: 1.1em;
+        border: 3px solid #E2E2E2;
+      }
+      
+    </style>
+  </head>
+  
+  <body>
+    <div class="container">
+      <img class="dial" src="dial.png" width="811" height="900" alt="A vintage telephone dial, transparent and behind text">
+      <div class="card"></div>
+      
+      <h1 class="title">
+        Reach Out
+      </h1>
+      
+      <p class="insta">
+        <a href="https://www.instagram.com/jacklqnd/"><img class="logo" src="insta.png" width="36" height="36" alt="Instagram logo">jacklqnd</a>
+      </p>
+      <p class="email">
+        <a href="mailto:j4irelan@uwaterloo.ca">j4irelan@uwaterloo.ca</a>
+      </p>
+      <a class="home-button" href="index.html">Back to Home</a>
+    </div>
+    
+  </body>
+  
+</html>

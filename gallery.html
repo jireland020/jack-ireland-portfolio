@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <title>Gallery</title>
+    
+    <style>
+      body{
+        margin: 0;
+        padding: 120px 0px;
+        background-color: #B07C54;
+        box-sizing: border-box;
+        
+      }
+      
+      .container{
+        position: relative;
+        width: 1200px;
+        margin: 0 auto;
+      }
+      
+      .panel{
+        background-color: #EBC5AF;
+        border: 10px solid #FFEBDF;
+        margin-bottom: 20px;
+      }
+      
+      a{
+        color: #FFFFFF;
+        text-decoration: none;
+      }
+      
+      a:visited{
+        color: #FFFFFF;
+      }
+      
+      a:hover{
+        color: #F2E6A0;
+      }
+      
+      a:active{
+        color: #B5AE82;
+      }
+      
+      .home-button{
+        position: absolute;
+        top: -60px;
+        left: 0px;
+        padding: 10px 22px;
+        background-color: #EBC5AF;
+        color: #ADEDD1;
+        font-family: "Figtree", sans-serif;
+        font-size: 1.1em;
+        border: 3px solid #FFEBDF;
+      }
+      
+      .panel h2{
+        font-family: "Spectral", serif;
+        font-weight: 400;
+        font-size: 4.5em;
+        color: #2F2A12;
+        text-align: center;
+        margin: 40px 0px 30px 0px;
+      }
+      
+      .painting h2{
+        font-size: 6em;
+      }
+      
+      .work{
+        margin: 0px auto 60px auto;
+        text-align: center;
+      }
+      
+      .work img{
+        display: block;
+        margin: 0px auto 15px auto;
+      }
+      
+      .work p{
+        font-family: "Figtree", sans-serif;
+        font-size: 1.3em;
+        line-height: 1.4;
+        color: #2F2A12;
+        margin: 0px auto;
+        width: 400px;
+      }
+      
+      .portraits{
+        position: relative;
+        width: 760px;
+        height: 500px;
+        margin: 140px auto 170px auto;
+      }
+      
+      .portrait-left{
+        position: absolute;
+        left: 0px;
+        top: 0px;
+      }
+      
+      .portrait-right{
+        position: absolute;
+        left: 291px;
+        top: 131px;
+      }
+      
+      .portraits p{
+        position: absolute;
+        left: 395px;
+        top: 25px;
+        width: 280px;
+        margin: 0px;
+        font-family: "Figtree", sans-serif;
+        font-size: 1.3em;
+        line-height: 1.4em;
+        text-align: center;
+        color: #2F2A12;
+      }
+      
+      .pair{
+        display: grid;
+        grid-template-columns: 50% 50%;
+      }
+      
+      .painting{
+        padding-bottom: 30px;
+      }
+      
+      .pages{
+        display: grid;
+        grid-template-columns: 33.33% 33.3% 33.3%;
+      }
+      
+      .link{
+        color: #2F2A12;
+        text-decoration: underline;
+      }
+      
+      .link:hover{
+        color: #8A4B2A;
+      }
+    
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <a class="home-button" href="index.html">Back to Home</a>
+      <div class="panel video">
+        <h2>
+          VIDEO CREATION
+        </h2>
+        
+        <div class="work">
+          <a href="https://youtu.be/EKx2--xlKTo"><img src="scaddabush.png" width="576" height="320" alt="Title screen from a short Scaddabush documentary"></a>
+          <p>
+            "Scaddabush: A Little Bit of This, a Little Bit of That"<br>2026<br><a class="link" href="https://youtu.be/EKx2--xlKTo">Watch The Full Video (Youtube)</a>
+          </p>
+        </div>
+        
+      </div>
+      <div class="panel painting">
+        <h2>
+          PAINTING
+        </h2>
+        <div class="work">
+        <img src="cousins.png" width="488" height="461" alt="A painting of two children in snowsuits, walking through the snow">
+          <p>
+            "Cousins"<br>2026
+          </p>
+        </div>
+        <div class="portraits">
+          <img class="portrait-left" src="portrait1.png" width="341" height="427" alt="A painted portrait of a woman with streaks of stars wrapping around her, in front of a starry background">
+          <img class="portrait-right" src="portrait3.png" width="469" height="371" alt="A painted portrait of a man coloured yellow in a white shirt">
+          <p>
+            A series of stylized portraits, 2026
+          </p>
+        </div>
+        <div class="pair">
+          <div class="work">
+            <img src="tingmo.png" width="339" height="461" alt="A portrait of a black cat wearing a Toronto Maple Leafs hockey jersey">
+            <p>
+              "Tingmo"<br>2024
+            </p>
+          </div>
+          <div class="work">
+            <img src="midst.png" width="349" height="467" alt="Abstract painting of an anguished face with a tree sprouting out of its head">
+            <p>
+              "Midst"<br>2024
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="panel design">
+        <h2>
+          GRAPHIC DESIGN
+        </h2>
+        <div class="work">
+          <a href="magazine.pdf"><img src="magazine.jpg" width="400" height="518" alt="Magazine cover for my year one at rev. Pictures my dorm door with broken wall graphics surrounding"></a>
+          <p>
+            Year One @ REV<br>A Magazine<br>2026<br><a class="link" href="magazinefull.pdf">Read in Full (PDF)</a>
+          </p>
+        </div>
+    </div>
+    </div>
+  </body>
+</html>

@@ -9,47 +9,48 @@
   <style>
     body{
       padding: 120px 0px;
-      background-color: #E0CB60;
+      background-color: #54B0AA;
       margin: 0px;
       box-sizing: border-box;
     }
     
     .container{
-    height: 580px; 
-    width: 1200px;
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: 25% 50% 25%;
-    background-color: #EBE6AF;
+      height: 580px; 
+      width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 25% 50% 25%;
+      background-color: #AFEBE6;
+      border: 10px solid #DFFFFC;
+      
     
   }
     .grid-item{
       position: relative;
       text-align: center;
-      border: 2px dashed red;
         
       }
     .circle{
       display: block;
       margin: 0 auto;
-      width: 180px;
-      height: 180px;
+      width: 240px;
+      height: 240px;
       border-radius: 50%;
       background-color: #2F2A08;
       
     }
     
     .me .circle{
-      margin-top: 230px;
+      margin-top: 170px;
     }
     .contact .circle{
-      margin-top: 230px;
+      margin-top: 170px;
     }
     
     .gallery .circle{
-      width: 250px;
-      height: 250px;
-      margin-top: 195px;
+      width: 340px;
+      height: 340px;
+      margin-top: 120px;
       
     }
     
@@ -58,49 +59,81 @@
       left: 0px;
       right: 0px;
       font-family: "Spectral", serif;
-        font-weight: 500;
-        font-style: normal;
-        font-size: 2.5em;
-        margin: 0;
-        color: #2F2A08;
+      font-weight: 500;
+      font-style: normal;
+      font-size: 2.7em;
+      margin: 0;
+      color: #2F2A08;
     }
     
     .me h2{
-      top: 160px;
+      top: 105px;
     }
     
     .contact h2{
-      top: 160px;
+      top: 105px;
     }
     
     .gallery h2{
-      top: 460px;
+      top: 475px;
+      font-size: 3.9em;
     }
     
     .tree{
       position: absolute;
-      top: 150px;
-      left: 170px;
-}
+      top: 90px;
+      left: 40px;
+    }
+    
+    .angel{
+      position: absolute;
+      top: 135.5px;
+      left: -41px;
+    }
+    
+    .leaves{
+      position: absolute;
+      top: 149px;
+      left: -30px;
+    }
+    
+    a{
+      color: #2F2A08;
+      text-decoration: none;
+    }
+    
+    a:visited{
+      color: #2F2A08;
+    }
+    
+    a:hover{
+      color: #3A8370;
+    }
+    
+    a:active{
+      color: #90FFF6;
+    }
     
   </style>
 </head>
 <body>
   <div class="container">
     <div class="grid-item me">
-      <h2>ME</h2>
-      <div class="circle">
+      <h2><a href="me.html">ME</a></h2>
+      <a href="me.html"><img class="angel" src="angel.png" width="380" height="315" alt="An angel pendant"></a>
+      <a class="circle" href="me.html"></a>
       </div>
       
-    </div>
     <div class="grid-item gallery">
-      <div class="circle"></div>
-      <img class="tree" src="treeuse.png" width="260" height="364" alt="A Distorted Tree">
-      <h2>GALLERY</h2>
+      <a class="circle" href="gallery.html"></a>
+      <a href="gallery.html"><img class="tree" src="treeuse.png" width="500" height="390" alt="A Distorted Tree"></a>
+      <h2><a href="gallery.html">GALLERY</a></h2>
     </div>
+    
     <div class="grid-item contact">
-      <h2>CONTACT</h2>
-      <div class="circle"></div>
+      <h2><a href="contact.html">CONTACT</a></h2>
+      <a href="contact.html"><img class="leaves" src="leaves.png" width="357" height="260" alt="Some Distorted Leaves"></a>
+      <a class="circle" href="contact.html"></a>
     </div>
   </div>
 </body>

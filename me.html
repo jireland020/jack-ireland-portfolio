@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+  <head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <title>Me</title>
+    <style>
+      body{
+        margin: 0;
+        padding: 120px 0px;
+        background-color: #54B079;
+        box-sizing: border-box;
+      }
+      
+      .container{
+        width: 1200px;
+        margin: 0 auto;
+        position: relative;
+      }
+      
+      .home-button{
+        text-decoration: none;
+        position: absolute;
+        top: -65px;
+        left: 0px;
+        padding: 10px 22px;
+        background-color: #195626;
+        color: #ADEDD1;
+        font-family: "Figtree", sans-serif;
+        font-size: 1.1em;
+        border: 3px solid #ADEDD1;
+      }
+      
+      a:hover{
+        background-color: #ADEDD1;
+        color: #195626;
+      }
+      
+      a:active{
+        background-color: #94CFB2;
+      }
+      
+      .panel{
+        background-color: #ADEDD1;
+        border: 10px solid #94CFB2;
+        margin-bottom: 12px;
+      }
+      
+      .intro{
+        position: relative;
+        display: grid;
+        grid-template-columns: 805px 375px;
+      }
+      
+      .intro-text{
+        position: relative;
+        padding: 260px 60px 0px 50px;
+        font-family: "Figtree", sans-serif;
+      }
+      
+      .intro-text h1{
+        font-size: 1em;
+        margin: 0px;
+      }
+      
+      .intro-text p{
+        width: 430px;
+        margin: 0px 0px 40px 0px;
+        font-size: 1.3em;
+        line-height: 1.6;
+        color: #17452A;
+      }
+      
+      .intro-text p.first{
+        margin-bottom: 30px;
+        font-size: 1.5em;
+        font-weight: 500;
+      }
+      
+      .intro-text p.right{
+        margin-left: auto;
+        text-align: right;
+      }
+      
+      .intro-text p.last{
+        margin-bottom: 0px;
+      }
+      
+      .angel{
+        position: absolute;
+        left: -40px;
+        top: 78px;
+        opacity: 8%;
+      }
+      
+      .portrait{
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      
+      .firstname{
+        position: absolute;
+        font-family: "Spectral", serif;
+        font-weight: 400;
+        color: #195626;
+        top: 20px;
+        right: -110px;
+        font-size: 7.5em;
+        line-height: 1;
+      }
+      
+      .lastname{
+        position: absolute;
+        font-family: "Spectral", serif;
+        font-weight: 400;
+        color: #195626;
+        top: 140px;
+        right: -89px;
+        font-size: 5.5em;
+        line-height: 1;
+      }
+      
+      .as-of-now h2{
+        font-family: "Spectral", serif;
+        font-weight: 400;
+        font-size: 5.5em;
+        color: #195626;
+        text-align: center;
+        margin: 20px 0px 30px 0px;
+      }
+      
+      .sketches{
+        display: grid;
+        grid-template-columns: 33.33% 33.33% 33.33%;
+      }
+    
+      .sketches img{
+        display: block;
+        margin: 0 auto;
+      }
+      
+      .columns{
+        display: grid;
+        grid-template-columns: 33.2% 0.3% 33% 0.3% 33.2%;
+        margin-top: 40px;
+      }
+      
+      .columns hr{
+        width: 3px;
+        height: 900px;
+        margin: -10px auto;
+        border: none;
+        background-color: #6BAF7A;
+      }
+      
+      .item{
+        width: 190px;
+        height: 270px;
+        margin: 0 auto 60px auto;
+      }
+      
+      .item img{
+        display: block;
+        width: 190px;
+        height: 190px;
+        border: 3px solid #6BAF7A;
+      }
+      
+      .item p{
+        font-family: "Figtree", sans-serif;
+        font-size: 1.8em;
+        line-height: 1;
+        color: #195626;
+        text-align: center;
+        margin: 10px 0px 0px 0px;
+      }
+        
+      .tools-title{
+        font-family: "Spectral", serif;
+        font-size: 4.5em;
+        text-align: center;
+        margin: 40px 0px 30px 0px;
+      }
+      
+      .tools{
+        width: 900px;
+        margin: 0 auto 60px auto;
+        background-color: #D6F7E8;
+      }
+        
+      .tools-head{
+        font-family: "Spectral", serif;
+        font-size: 1.6em;
+        background-color: #6BAF7A;
+        color: #FFFFFF;
+        padding: 15px;
+        border: 2px solid #6BAF7A;
+      }
+      
+      .tools-cell{
+        font-family: "Figtree", sans-serif;
+        font-size: 1.3em;
+        padding: 15px;
+        border: 2px solid #6BAF7A;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <a class="home-button" href="index.html">Back to Home</a>
+      <div class="panel intro">
+      <img class="angel" src="angel.png" width="900" height="780" alt="A transparent image of an angel pendant, behind text">
+      
+      <div class="intro-text">
+        <h1>
+          <span class="firstname">JACK</span>
+          <span class="lastname">IRELAND</span>
+          </h1>
+          <p class="first">
+            Hi, I’m Jack, a Global Business and Digital Arts student entering my 2B term at the University of Waterloo.
+          </p>
+          <p class="right">
+            In my designs, I like to focus on turning things that don’t seem interesting into compelling pieces of art. The challenge of turning mundane, everyday things into something worth looking at drives me to keep iterating.
+          </p>
+          <p class="last">
+            I also like to experiment with how music changes people’s perception of what they’re looking at or doing.
+          </p>
+        
+      </div>
+      <img class="portrait" src="portrait.png" width="375" height="760" alt="A portrait of me, Jack Ireland, Running.">
+        
+      </div>
+      
+      <div class="panel">
+        <h2 class="tools-title">
+          Tools and Skills
+        </h2>
+        <table class="tools">
+          <tr>
+            <th class="tools-head">Tool</th>
+            <th class="tools-head">Use</th>
+            <th class="tools-head">Comfort Level</th>
+          </tr>
+          <tr>
+            <td class="tools-cell">Photoshop</td>
+            <td class="tools-cell">Photo editing and adjustments</td>
+            <td class="tools-cell">High</td>
+          </tr>
+          <tr>
+            <td class="tools-cell">Illustrator</td>
+            <td class="tools-cell">Logo and vector creation</td>
+            <td class="tools-cell">Medium</td>
+          </tr>
+          <tr>
+            <td class="tools-cell">Premiere</td>
+            <td class="tools-cell">Video editing and personal projects</td>
+            <td class="tools-cell">High</td>
+          </tr>
+        </table>
+      </div>
+    
+    <div class="panel as-of-now">
+      <h2>AS OF NOW</h2>
+      <div class="sketches">
+        <img src="ear.png" width="220" height="330" alt="Black and white sketch of a human ear. It represents what I am listening to currently.">
+        <img src="eye.png" width="350" height="320" alt="Black and white sketch of a human eye. It represents what I am watching currently.">
+        <img src="hand.png" width="420" height="390" alt="Black and white sketch of a human hand. It represents what activities I currently enjoy.">
+      </div>
+      
+      <div class="columns">
+        <div class="column">
+          <div class="item">
+            <img src="drake.png" width="190" height="190" alt="The Canadian rapper Drake pictured performing on stage.">
+            <p>drake</p>
+            </div>
+            <div class="item">
+            <img src="wade.png" width="190" height="190" alt="The Australian country singer Wade Forster pictured riding a horse.">
+            <p>wade forster</p>
+            </div>
+            <div class="item">
+            <img src="sade.png" width="190" height="190" alt="Portrait photo of The Nigerian R&B singer Sade">
+            <p>sade</p>
+            </div>
+          </div>
+          <hr>
+          <div class="column">
+            <div class="item">
+            <img src="atlanta.png" width="190" height="190" alt="The 2016 TV series Atlanta. Image features the main cast ensemble.">
+            <p>atlanta</p>
+            </div>
+            <div class="item">
+            <img src="raps.png" width="190" height="190" alt="The Toronto Raptors (NBA team). Image features Raptor Kawhi Leonard.">
+            <p>toronto raptors</p>
+            </div>
+            <div class="item">
+            <img src="tires.png" width="190" height="190" alt="The 2024 TV series Tires. Image features main characters Shane and Will.">
+            <p>tires</p>
+            </div>
+            </div>
+            <hr>
+            <div class="column">
+            <div class="item">
+            <img src="basketball.png" width="190" height="190" alt="A basketball being shot through a hoop.">
+            <p>basketball</p>
+            </div>
+            <div class="item">
+            <img src="editing.png" width="190" height="190" alt="A screenshot of Adobe's Premiere Pro in action.">
+            <p>video editing</p>
+            </div>
+            <div class="item">
+            <img src="biking.png" width="190" height="190" alt="A mountain bike traversing offroad terrain.">
+            <p>biking</p>
+            </div>
+              
+        </div>
+      </div>
+    </div>
+    </div>
+  </body>
+</html>
